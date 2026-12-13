@@ -248,10 +248,7 @@ Potential next steps for the project include:
 - **Programme:** Master of Computer Applications (MCA)
 - **Semester:** III
 - **Project:** Mini Project-II
-- **Institute:** S. K. Patel Institute of Management & Computer Studies
-- **University:** Kadi Sarva Vishwavidyalaya
-- **Project guide:** Ms. Hina Patel
-- **Group:** 52
+
 
 ## Contributing
 
